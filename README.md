@@ -8,4 +8,4 @@ Computer Science student at TU Hamburg. I build software close to the hardware a
 
 `C` `C++` `Python` `ROS 2` `Docker` `Linux` `FastAPI` `Google Cloud`
 
-[Portfolio](https://2002-yaw.github.io/portfolio-website/) · [Email](mailto:yaw17beng@outlook.com)
+[Portfolio](https://2002-yaw.github.io/portfolio-website/) · [LinkedIn](https://www.linkedin.com/in/yaw-adu-asare-obeng-2544392a7/) · [Email](mailto:yaw17beng@outlook.com)
