@@ -1,0 +1,11 @@
+### Hi, I'm Yaw
+
+Computer Science student at TU Hamburg. I build software close to the hardware and close to the user.
+
+- **Now:** bachelor thesis on a flash file system (UFFS) for small embedded devices
+- **Work:** AI Product Engineer (working student) at Justaddsugar, building FastAPI services and frontends for AI products
+- **Before:** IMU and GPS driver and CI for E-gnition Hamburg's driverless Formula Student car. Our team won the Driverless Cup at Formula Student Germany 2026.
+
+`C` `C++` `Python` `ROS 2` `Docker` `Linux` `FastAPI` `Google Cloud`
+
+[Portfolio](https://2002-yaw.github.io/portfolio-website/) · [Email](mailto:yaw17beng@outlook.com)
