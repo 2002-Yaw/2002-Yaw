@@ -2,7 +2,7 @@
 
 Computer Science student at TU Hamburg. I build software close to the hardware and close to the user.
 
-- **Now:** bachelor thesis on a flash file system (UFFS) for small embedded devices
+- **Now:** bachelor thesis on benchmarking the UFFS flash file system on simulated and real NAND flash
 - **Work:** AI Product Engineer (working student) at Justaddsugar, building FastAPI services and frontends for AI products
 - **Before:** IMU driver, GPS integration and CI for E-gnition Hamburg's driverless Formula Student car. Our team won the Driverless Cup at Formula Student Germany 2026.
 
